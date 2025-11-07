@@ -1,0 +1,10 @@
+opencv-python
+tensorflow>=2.12
+numpy
+pandas
+mtcnn
+tqdm
+scikit-learn
+matplotlib
+click
+imutils
